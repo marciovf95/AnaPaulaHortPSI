@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <title>Ana Paula Hort | Avaliação Psicológica (WISC, WAIS) e Psicanálise — Londrina/PR e Online</title>
-  <meta name="description" content="Ana Paula Hort Candido (CRP 08/44722) — Psicóloga e Psicanalista. Avaliação Psicológica (WISC, WAIS, BPA, FDT) para crianças, adolescentes e adultos, e Psicoterapia para adolescentes e adultos. Londrina/PR e online." />
+  <meta name="description" content="Ana Paula Hort Candido (CRP 08/44722) — Psicóloga e Psicanalista. Avaliação Psicológica (WISC, WAIS, BPA, FDT) para crianças a partir de 6 anos até idosos, e Psicoterapia para adultos. Londrina/PR e online." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://anapaulahortpsi.com.br/" />
   <meta property="og:url" content="https://anapaulahortpsi.com.br/" />
@@ -16,7 +16,7 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:title" content="Ana Paula Hort | Psicóloga & Psicanalista — Londrina/PR e Online" />
-  <meta property="og:description" content="Avaliação Psicológica (WISC, WAIS, BPA, FDT) para crianças, adolescentes e adultos, e Psicoterapia para adolescentes e adultos. Londrina/PR e online." />
+  <meta property="og:description" content="Avaliação Psicológica (WISC, WAIS, BPA, FDT) para crianças a partir de 6 anos até idosos, e Psicoterapia para adultos. Londrina/PR e online." />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Ana Paula Hort | Psicóloga & Psicanalista — Londrina/PR e Online" />
@@ -31,7 +31,7 @@
     "url": "https://anapaulahortpsi.com.br/",
     "image": "https://anapaulahortpsi.com.br/ana-paula.jpg",
     "telephone": "+554391212764",
-    "description": "Avaliação Psicológica (WISC, WAIS, BPA, FDT) para crianças, adolescentes e adultos, e Psicoterapia de orientação psicanalítica para adolescentes e adultos. Atendimento presencial em Londrina/PR e online para Brasil e exterior.",
+    "description": "Avaliação Psicológica (WISC, WAIS, BPA, FDT) para crianças a partir de 6 anos até idosos, e Psicoterapia de orientação psicanalítica para adultos. Atendimento presencial em Londrina/PR e online para Brasil e exterior.",
     "areaServed": ["Londrina", "Paraná", "Brasil", "Exterior"],
     "knowsAbout": ["Avaliação Psicológica", "WISC", "WAIS", "BPA", "FDT", "Psicanálise", "Psicoterapia"],
     "address": {
@@ -71,7 +71,7 @@
         "name": "Você atende crianças?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Realizo Avaliação Psicológica (como a aplicação do WISC) para crianças, adolescentes e adultos. Já o atendimento de Psicoterapia / Psicanálise é voltado para adolescentes e adultos."
+          "text": "Realizo Avaliação Psicológica (como a aplicação do WISC) para crianças a partir de 6 anos até idosos. Já o atendimento de Psicoterapia / Psicanálise é voltado exclusivamente para adultos."
         }
       },
       {
@@ -592,7 +592,7 @@
     .steps {
       position: relative;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
       gap: 18px;
       margin-top: 30px;
     }
@@ -636,6 +636,7 @@
     .steps.in-view .step:nth-child(2) .step-num { transition-delay: 0.12s; }
     .steps.in-view .step:nth-child(3) .step-num { transition-delay: 0.24s; }
     .steps.in-view .step:nth-child(4) .step-num { transition-delay: 0.36s; }
+    .steps.in-view .step:nth-child(5) .step-num { transition-delay: 0.48s; }
 
     .step h3 { font-size: 1.25rem; margin-bottom: 6px; }
     .step p { font-size: 0.9rem; color: var(--muted); }
@@ -817,7 +818,7 @@
     <div class="container nav">
       <div class="brand">
         <strong>Ana Paula Hort</strong>
-        <span>Psicóloga & Psicanalista • CRP 08/44722</span>
+        <span>Psicóloga • CRP 08/44722</span>
       </div>
       <nav class="nav-links">
         <a href="#servicos">Serviços</a>
@@ -858,8 +859,8 @@
           </div>
 
           <div class="trust-row">
-            <div class="trust-item"><strong>Avaliação:</strong> Crianças, Adolescentes e Adultos</div>
-            <div class="trust-item"><strong>Psicoterapia:</strong> Adolescentes e Adultos</div>
+            <div class="trust-item"><strong>Avaliação:</strong> Crianças a partir de 6 anos, Adolescentes, Adultos e Idosos</div>
+            <div class="trust-item"><strong>Psicoterapia:</strong> Adultos</div>
             <div class="trust-item"><strong>Testes:</strong> WISC, WAIS, BPA e FDT</div>
           </div>
         </div>
@@ -882,9 +883,10 @@
           <div class="triage-group">
             <span class="triage-label">2. Para quem é?</span>
             <div class="chip-group" data-group="publico">
-              <button type="button" class="chip" data-value="Criança" id="chip-crianca">Criança (Testes)</button>
-              <button type="button" class="chip active" data-value="Adolescente">Adolescente</button>
-              <button type="button" class="chip" data-value="Adulto">Adulto</button>
+              <button type="button" class="chip" data-value="Criança (6+ anos)" id="chip-crianca">Criança (6+ anos)</button>
+              <button type="button" class="chip" data-value="Adolescente" id="chip-adolescente">Adolescente</button>
+              <button type="button" class="chip active" data-value="Adulto">Adulto</button>
+              <button type="button" class="chip" data-value="Idoso">Idoso</button>
             </div>
           </div>
 
@@ -918,14 +920,14 @@
         <div class="switcher" role="tablist" id="service-switcher">
           <div class="switch-pill" id="switch-pill"></div>
           <button type="button" class="switch-btn active" data-tab="tab-avaliacao">Avaliação Psicológica</button>
-          <button type="button" class="switch-btn" data-tab="tab-psicoterapia">Psicoterapia & Psicanálise</button>
+          <button type="button" class="switch-btn" data-tab="tab-psicoterapia">Psicoterapia</button>
         </div>
 
         <div id="tab-avaliacao" class="panel active">
           <div class="cards">
             <article class="card">
               <h3>Demandas Médicas e Escolares</h3>
-              <p>Investigação psicológica cuidadosa para encaminhamentos de médicos, escolas ou busca própria em crianças, adolescentes e adultos.</p>
+              <p>Investigação psicológica cuidadosa para encaminhamentos de médicos, escolas ou busca própria, atendendo crianças a partir de 6 anos até idosos.</p>
             </article>
             <article class="card">
               <h3>Instrumentos Validados</h3>
@@ -941,20 +943,25 @@
             <div class="step">
               <span class="step-num">1</span>
               <h3>Entrevista Inicial</h3>
-              <p>Anamnese para compreender a queixa, histórico e definir quais instrumentos serão usados.</p>
+              <p>Anamnese para compreender a queixa, o histórico e definir quais instrumentos serão usados.</p>
             </div>
             <div class="step">
               <span class="step-num">2</span>
+              <h3>Entrevista com Fontes Complementares</h3>
+              <p>Coleta de informações junto a familiares, escola ou cuidadores, visando ampliar a compreensão sobre a história de vida, o funcionamento cotidiano e as manifestações comportamentais em diferentes contextos.</p>
+            </div>
+            <div class="step">
+              <span class="step-num">3</span>
               <h3>Sessões de Aplicação</h3>
               <p>Encontros presenciais em Londrina/PR ou online, conforme indicação clínica e protocolo.</p>
             </div>
             <div class="step">
-              <span class="step-num">3</span>
+              <span class="step-num">4</span>
               <h3>Análise Integrada</h3>
-              <p>Correção técnica dos testes somada à observação clínica e contexto de vida.</p>
+              <p>Correção técnica dos testes somada à observação clínica e ao contexto de vida.</p>
             </div>
             <div class="step">
-              <span class="step-num">4</span>
+              <span class="step-num">5</span>
               <h3>Devolutiva e Laudo</h3>
               <p>Retorno detalhado dos achados e entrega do laudo psicológico.</p>
             </div>
@@ -1051,7 +1058,7 @@
             <h2 style="font-size: clamp(1.6rem, 2.6vw, 2.1rem); margin-bottom: 10px;">Ana Paula Hort Candido</h2>
             <p style="color: var(--muted); max-width: 72ch;">
               Psicóloga (<strong>CRP 08/44722</strong>) e Psicanalista (<strong>SPP/PR 2020</strong>), com atuação em <strong>Londrina/PR</strong> e atendimento online para todo o Brasil e brasileiros no exterior.
-              Realizo <strong>Avaliação Psicológica</strong> para crianças, adolescentes e adultos — utilizando instrumentos validados como <strong>WISC, WAIS, BPA e FDT</strong> — e <strong>Psicoterapia de orientação psicanalítica</strong> para adolescentes e adultos.
+              Realizo <strong>Avaliação Psicológica</strong> para crianças a partir de 6 anos até idosos — utilizando instrumentos validados como <strong>WISC, WAIS, BPA e FDT</strong> — e <strong>Psicoterapia de orientação psicanalítica</strong> para adultos.
             </p>
           </div>
         </div>
@@ -1077,7 +1084,7 @@
           </details>
           <details>
             <summary>Você atende crianças? <span class="faq-icon">+</span></summary>
-            <p>Realizo <strong>Avaliação Psicológica</strong> (como a aplicação de testes como o WISC) para <strong>crianças, adolescentes e adultos</strong>. Já o acompanhamento em <strong>Psicoterapia / Psicanálise</strong> é voltado exclusivamente para <strong>adolescentes e adultos</strong>.</p>
+            <p>Realizo <strong>Avaliação Psicológica</strong> (como a aplicação de testes como o WISC) para <strong>crianças a partir de 6 anos até idosos</strong>. Já o acompanhamento em <strong>Psicoterapia / Psicanálise</strong> é voltado exclusivamente para <strong>adultos</strong>.</p>
           </details>
           <details>
             <summary>Em quais regiões de Londrina você atende presencialmente? <span class="faq-icon">+</span></summary>
@@ -1124,24 +1131,25 @@
     // 1. Triagem interativa no Hero
     const state = {
       servico: "Avaliação Psicológica",
-      publico: "Adolescente",
+      publico: "Adulto",
       modalidade: "Presencial em Londrina/PR"
     };
 
     const previewEl = document.getElementById("triage-preview");
     const ctaEl = document.getElementById("triage-cta");
     const chipCrianca = document.getElementById("chip-crianca");
+    const chipAdolescente = document.getElementById("chip-adolescente");
 
     function updateTriage() {
-      if (chipCrianca) {
-        const isTerapia = state.servico.includes("Psicoterapia");
-        chipCrianca.style.display = isTerapia ? "none" : "inline-block";
-        if (isTerapia && state.publico === "Criança") {
-          state.publico = "Adolescente";
-          chipCrianca.classList.remove("active");
-          const adol = document.querySelector('[data-group="publico"] [data-value="Adolescente"]');
-          if (adol) adol.classList.add("active");
-        }
+      const isTerapia = state.servico.includes("Psicoterapia");
+      [chipCrianca, chipAdolescente].forEach((chip) => {
+        if (chip) chip.style.display = isTerapia ? "none" : "inline-block";
+      });
+      if (isTerapia && (state.publico.startsWith("Criança") || state.publico === "Adolescente")) {
+        state.publico = "Adulto";
+        document.querySelectorAll('[data-group="publico"] .chip').forEach((c) => c.classList.remove("active"));
+        const adulto = document.querySelector('[data-group="publico"] [data-value="Adulto"]');
+        if (adulto) adulto.classList.add("active");
       }
       const msg = `Olá, Ana Paula! Gostaria de informações sobre ${state.servico} para ${state.publico}, na modalidade ${state.modalidade}.`;
       previewEl.innerHTML = `<strong>Resumo do pedido:</strong> ${state.servico} • ${state.publico} • ${state.modalidade}`;
@@ -1198,20 +1206,20 @@
       },
       wais: {
         title: "WAIS — Escala Wechsler de Inteligência para Adultos",
-        desc: "Versão voltada para adolescentes mais velhos e adultos. Oferece um perfil detalhado das habilidades cognitivas, pontos fortes e dificuldades, sendo muito utilizado em investigações clínicas amplas.",
-        age: "A partir de 16 anos e Adultos",
+        desc: "Versão voltada para adolescentes acima de 16 anos, adultos e idosos. Oferece um perfil detalhado das habilidades cognitivas, pontos fortes e dificuldades, sendo muito utilizado em investigações clínicas amplas.",
+        age: "A partir de 16 anos, Adultos e Idosos",
         focus: "Perfil cognitivo, memória operacional, raciocínio verbal e lógico"
       },
       bpa: {
         title: "BPA — Bateria Psicológica para Avaliação da Atenção",
-        desc: "Avalia de forma objetiva diferentes tipos de atenção: concentrada (manter o foco), dividida (lidar com mais de um estímulo) e alternada (mudar o foco entre tarefas).",
-        age: "Crianças, Adolescentes e Adultos",
+        desc: "Avalia diferentes modalidades da atenção: concentrada (manter o foco em uma atividade), dividida (direcionar a atenção a mais de um estímulo simultaneamente) e alternada (alternar o foco entre diferentes tarefas ou estímulos).",
+        age: "Crianças a partir de 6 anos até Idosos",
         focus: "Atenção concentrada, dividida e alternada"
       },
       fdt: {
         title: "FDT — Teste dos Cinco Dígitos",
         desc: "Avalia velocidade de processamento cognitivo e funções executivas importantes para o dia a dia, como controle inibitório (frear respostas automáticas) e flexibilidade cognitiva.",
-        age: "Crianças, Adolescentes e Adultos",
+        age: "Crianças a partir de 6 anos até Idosos",
         focus: "Velocidade de processamento, controle inibitório e flexibilidade"
       }
     };
