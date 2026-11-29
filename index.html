@@ -472,7 +472,7 @@
       display: grid;
       grid-template-columns: 0.95fr 1.25fr;
       gap: 24px;
-      align-items: stretch;
+      align-items: start;
     }
 
     .test-tabs {
@@ -514,6 +514,8 @@
     }
 
     .test-detail {
+      position: sticky;
+      top: 96px;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
@@ -521,7 +523,6 @@
       box-shadow: var(--shadow-sm);
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
       gap: 18px;
     }
 
@@ -846,6 +847,7 @@
       .hero-grid, .tests-layout, .about-card { grid-template-columns: 1fr; }
       .nav-links { display: none; }
       .hero { padding: 44px 0 42px; }
+      .test-detail { position: static; }
       .test-meta { grid-template-columns: 1fr; }
     }
   </style>
