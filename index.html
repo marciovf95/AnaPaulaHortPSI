@@ -1214,7 +1214,13 @@
 
   <footer>
     <div class="container">
-      <p>Ana Paula Hort Candido • Psicóloga • CRP 08/44722 • Londrina/PR e Online</p>
+      <p>
+        Ana Paula Hort Candido • Psicóloga • CRP 08/44722 • Londrina/PR e Online
+        <br />
+        <a href="privacidade.html" style="text-decoration: underline;">Política de Privacidade (LGPD)</a>
+        •
+        <button type="button" id="manage-cookies" style="background:none; border:none; color:inherit; font:inherit; text-decoration:underline; cursor:pointer;">Gerenciar cookies</button>
+      </p>
     </div>
   </footer>
 
@@ -1229,6 +1235,7 @@
     <div>
       <strong style="color:#1e293b; display:block; margin-bottom:4px;">Privacidade e Cookies (LGPD)</strong>
       Usamos cookies apenas para medir acessos e melhorar nossos anúncios no Google, sem coletar dados clínicos.
+      <a href="privacidade.html" style="color:#3b74a8; text-decoration:underline; font-weight:600;">Política de Privacidade</a>.
     </div>
     <div style="display:flex; gap:8px; justify-content:flex-end;">
       <button type="button" id="lgpd-reject" style="padding:7px 14px; border-radius:999px; border:1px solid #d7e4f2; background:#f6f9fc; color:#526277; font-weight:600; cursor:pointer;">Recusar</button>
@@ -1490,6 +1497,9 @@
     };
     document.getElementById("lgpd-accept")?.addEventListener("click", () => setLgpd("granted"));
     document.getElementById("lgpd-reject")?.addEventListener("click", () => setLgpd("denied"));
+    document.getElementById("manage-cookies")?.addEventListener("click", () => {
+      if (lgpdBanner) lgpdBanner.style.display = "flex";
+    });
   </script>
 </body>
 </html>
