@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -1219,6 +1220,17 @@
 
   <a id="float-wa" class="wa-float" href="#">WhatsApp</a>
 
+  <div id="lgpd-banner" style="display:none; position:fixed; left:18px; bottom:18px; z-index:45; max-width:380px; width:calc(100% - 36px); background:#ffffff; border:1px solid #d7e4f2; border-radius:16px; padding:16px 18px; box-shadow:0 14px 36px rgba(30,41,59,0.12); flex-direction:column; gap:12px; font-size:0.84rem; color:#526277;">
+    <div>
+      <strong style="color:#1e293b; display:block; margin-bottom:4px;">Privacidade e Cookies (LGPD)</strong>
+      Usamos cookies apenas para medir acessos e melhorar nossos anúncios no Google, sem coletar dados clínicos.
+    </div>
+    <div style="display:flex; gap:8px; justify-content:flex-end;">
+      <button type="button" id="lgpd-reject" style="padding:7px 14px; border-radius:999px; border:1px solid #d7e4f2; background:#f6f9fc; color:#526277; font-weight:600; cursor:pointer;">Recusar</button>
+      <button type="button" id="lgpd-accept" style="padding:7px 14px; border-radius:999px; border:none; background:#3b74a8; color:#fff; font-weight:600; cursor:pointer;">Aceitar</button>
+    </div>
+  </div>
+
   <script>
     // IMPORTANTE: Substitua pelo número real do WhatsApp Business (apenas dígitos, com 55 + DDD)
     const WHATSAPP_NUMBER = "554391212764";
@@ -1474,16 +1486,5 @@
     document.getElementById("lgpd-accept")?.addEventListener("click", () => setLgpd("granted"));
     document.getElementById("lgpd-reject")?.addEventListener("click", () => setLgpd("denied"));
   </script>
-
-  <div id="lgpd-banner" style="display:none; position:fixed; left:18px; bottom:18px; z-index:45; max-width:390px; background:#ffffff; border:1px solid #d7e4f2; border-radius:16px; padding:16px 18px; box-shadow:0 14px 36px rgba(30,41,59,0.12); flex-direction:column; gap:12px; font-size:0.84rem; color:#526277;">
-    <div>
-      <strong style="color:#1e293b; display:block; margin-bottom:4px;">Privacidade e Cookies (LGPD)</strong>
-      Usamos cookies apenas para medir acessos e melhorar nossos anúncios no Google, sem coletar dados clínicos.
-    </div>
-    <div style="display:flex; gap:8px; justify-content:flex-end;">
-      <button type="button" id="lgpd-reject" style="padding:7px 14px; border-radius:999px; border:1px solid #d7e4f2; background:#f6f9fc; color:#526277; font-weight:600; cursor:pointer;">Recusar</button>
-      <button type="button" id="lgpd-accept" style="padding:7px 14px; border-radius:999px; border:none; background:#3b74a8; color:#fff; font-weight:600; cursor:pointer;">Aceitar</button>
-    </div>
-  </div>
 </body>
 </html>
