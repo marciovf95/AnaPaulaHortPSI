@@ -3,6 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    const savedConsent = localStorage.getItem('lgpd_consent');
+    gtag('consent', 'default', {
+      ad_storage: savedConsent === 'granted' ? 'granted' : 'denied',
+      ad_user_data: savedConsent === 'granted' ? 'granted' : 'denied',
+      ad_personalization: savedConsent === 'granted' ? 'granted' : 'denied',
+      analytics_storage: savedConsent === 'granted' ? 'granted' : 'denied'
+    });
+    gtag('js', new Date());
+  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WJTB8P3L"></script>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <title>Ana Paula Hort | Avaliação Psicológica (WISC, WAIS) e Psicanálise — Londrina/PR e Online</title>
   <meta name="description" content="Ana Paula Hort Candido (CRP 08/44722) — Psicóloga e Psicanalista. Avaliação Psicológica (WISC, WAIS, BPA, FDT, RAVLT, entre outros) para crianças a partir de 6 anos até idosos, e Psicoterapia para adultos. Londrina/PR e online." />
@@ -1433,6 +1446,44 @@
         setTimeout(() => triageCard.classList.remove("highlight"), 1200);
       });
     });
+
+    // 9. Evento de clique no WhatsApp + Banner LGPD (Google Consent Mode)
+    document.querySelectorAll('a[href*="wa.me/"]').forEach((waLink) => {
+      waLink.addEventListener("click", () => {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: "whatsapp_click" });
+      });
+    });
+
+    const lgpdBanner = document.getElementById("lgpd-banner");
+    if (lgpdBanner && !localStorage.getItem("lgpd_consent")) {
+      lgpdBanner.style.display = "flex";
+    }
+    const setLgpd = (status) => {
+      localStorage.setItem("lgpd_consent", status);
+      if (typeof gtag === "function") {
+        gtag("consent", "update", {
+          ad_storage: status,
+          ad_user_data: status,
+          ad_personalization: status,
+          analytics_storage: status
+        });
+      }
+      if (lgpdBanner) lgpdBanner.style.display = "none";
+    };
+    document.getElementById("lgpd-accept")?.addEventListener("click", () => setLgpd("granted"));
+    document.getElementById("lgpd-reject")?.addEventListener("click", () => setLgpd("denied"));
   </script>
+
+  <div id="lgpd-banner" style="display:none; position:fixed; left:18px; bottom:18px; z-index:45; max-width:390px; background:#ffffff; border:1px solid #d7e4f2; border-radius:16px; padding:16px 18px; box-shadow:0 14px 36px rgba(30,41,59,0.12); flex-direction:column; gap:12px; font-size:0.84rem; color:#526277;">
+    <div>
+      <strong style="color:#1e293b; display:block; margin-bottom:4px;">Privacidade e Cookies (LGPD)</strong>
+      Usamos cookies apenas para medir acessos e melhorar nossos anúncios no Google, sem coletar dados clínicos.
+    </div>
+    <div style="display:flex; gap:8px; justify-content:flex-end;">
+      <button type="button" id="lgpd-reject" style="padding:7px 14px; border-radius:999px; border:1px solid #d7e4f2; background:#f6f9fc; color:#526277; font-weight:600; cursor:pointer;">Recusar</button>
+      <button type="button" id="lgpd-accept" style="padding:7px 14px; border-radius:999px; border:none; background:#3b74a8; color:#fff; font-weight:600; cursor:pointer;">Aceitar</button>
+    </div>
+  </div>
 </body>
 </html>
