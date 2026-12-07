@@ -907,7 +907,7 @@
           </p>
 
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#agendar">Consultar disponibilidade</a>
+            <a id="hero-wa" class="btn btn-primary" href="#">Chamar no WhatsApp agora</a>
             <a class="btn btn-outline" href="#instrumentos">Conhecer os testes</a>
           </div>
 
@@ -1408,8 +1408,9 @@
 
     // 4. Botões gerais de WhatsApp
     const generalMsg = "Olá, Ana Paula! Vim pelo site e gostaria de informações sobre agendamento.";
-    ["final-wa", "float-wa"].forEach((id) => {
+    ["hero-wa", "final-wa", "float-wa"].forEach((id) => {
       const el = document.getElementById(id);
+      if (!el) return;
       el.href = buildWaLink(generalMsg);
       el.target = "_blank";
       el.rel = "noopener";
@@ -1479,9 +1480,22 @@
       });
     });
 
+    // Microsoft Clarity (grátis): só carrega se o visitante aceitar os cookies (LGPD)
+    const CLARITY_ID = "";
+    function loadClarity() {
+      if (!CLARITY_ID || window.clarity) return;
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", CLARITY_ID);
+    }
+
     const lgpdBanner = document.getElementById("lgpd-banner");
     if (lgpdBanner && !localStorage.getItem("lgpd_consent")) {
       lgpdBanner.style.display = "flex";
+    } else if (localStorage.getItem("lgpd_consent") === "granted") {
+      loadClarity();
     }
     const setLgpd = (status) => {
       localStorage.setItem("lgpd_consent", status);
@@ -1493,6 +1507,7 @@
           analytics_storage: status
         });
       }
+      if (status === "granted") loadClarity();
       if (lgpdBanner) lgpdBanner.style.display = "none";
     };
     document.getElementById("lgpd-accept")?.addEventListener("click", () => setLgpd("granted"));
