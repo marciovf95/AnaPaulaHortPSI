@@ -853,9 +853,40 @@
     @media (max-width: 880px) {
       .hero-grid, .tests-layout, .about-card { grid-template-columns: 1fr; }
       .nav-links { display: none; }
-      .hero { padding: 44px 0 42px; }
+      .hero { padding: 36px 0 36px; }
       .test-detail { position: static; }
       .test-meta { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 640px) {
+      .container { padding: 0 16px; }
+      .nav { padding-top: 10px; padding-bottom: 10px; }
+      .brand strong { font-size: 1.25rem; }
+      .brand span { font-size: 0.72rem; }
+      .hero { padding: 22px 0 28px; }
+      .hero-grid { gap: 22px; }
+      .profile-chip { padding: 7px 14px 7px 7px; gap: 10px; margin-bottom: 14px; }
+      .profile-chip img { width: 44px; height: 44px; }
+      .profile-chip-info strong { font-size: 0.84rem; }
+      .profile-chip-info a { font-size: 0.76rem; }
+      .pill { font-size: 0.74rem; padding: 5px 11px; margin-bottom: 12px; }
+      .hero h1 { font-size: 1.85rem; margin-bottom: 12px; }
+      .hero-lead { font-size: 0.94rem; margin-bottom: 18px; }
+      .hero-actions { gap: 10px; margin-bottom: 18px; }
+      .hero-actions .btn { width: 100%; padding: 12px 18px; }
+      .trust-row { gap: 10px; font-size: 0.8rem; }
+      .triage-card { padding: 18px 16px; }
+      .triage-head { margin-bottom: 12px; }
+      .triage-head h3 { font-size: 1.3rem; }
+      .triage-group { margin-bottom: 12px; }
+      .triage-label { font-size: 0.73rem; margin-bottom: 6px; }
+      .chip { padding: 7px 12px; font-size: 0.8rem; }
+      .triage-preview { font-size: 0.8rem; padding: 10px 12px; }
+      section { padding: 44px 0; }
+      .card, .step, .test-detail { padding: 18px 16px; }
+      .cta-box { padding: 32px 18px; }
+      .wa-float { right: 14px; bottom: 14px; padding: 10px 15px; font-size: 0.84rem; }
+      footer { padding-bottom: 84px; }
     }
   </style>
 </head>
